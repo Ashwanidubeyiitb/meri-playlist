@@ -1,0 +1,27 @@
+name: Make website
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site*.zip", "build/**", ".github/workflows/website.yml"]
+permissions:
+  contents: write
+concurrency: website
+jobs:
+  make:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          [ -f index.html ] || unzip -qo "$(ls site*.zip | head -1)"
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q --break-system-packages numpy scipy
+      - run: bash build/make.sh
+      - if: always()
+        run: |
+          git config user.name github-actions
+          git config user.email actions@users.noreply.github.com
+          git rm -q --ignore-unmatch site*.zip
+          git add index.html sw.js manifest.webmanifest README.md tracks.json build media covers icons
+          git diff --cached --quiet || { git commit -qm "Add finished songs"; git pull -q --rebase; git push; }
