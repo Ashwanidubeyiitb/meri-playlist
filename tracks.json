@@ -1,0 +1,252 @@
+{
+ "title": "Meri Playlist",
+ "dedication": {
+  "to": "",
+  "note": "Har gaana, har line, aur uska matlab, sirf tumhare liye."
+ },
+ "tracks": [
+  {
+   "id": "kabhi-kabhi",
+   "title": "Kabhi Kabhi Mere Dil Mein",
+   "artist": "Original: Mukesh · Kabhi Kabhie",
+   "src": "media/kabhi-kabhi.mp4",
+   "video": "media/kabhi-kabhi.mp4",
+   "cover": "covers/kabhi-kabhi.jpg",
+   "meaning": "Gaane wale ko lagta hai ki uska pyaar koi ittefaq nahi, wo insaan banaya hi uske liye gaya hai. Jaise wo pehle sitaron mein rehti thi aur phir zameen pe bulayi gayi.\n\nIsme koi maang nahi hai, sirf hairaani hai ki itna khoobsurat koi mere hisse mein kaise aaya."
+  },
+  {
+   "id": "tumko-dekha",
+   "title": "Tumko Dekha To Ye Khayal Aaya",
+   "artist": "Original: Jagjit Singh · Saath Saath",
+   "src": "media/tumko-dekha.mp4",
+   "video": "media/tumko-dekha.mp4",
+   "cover": "covers/tumko-dekha.jpg",
+   "meaning": "Zindagi ko tez dhoop maano, aur kisi ek insaan ko us dhoop mein ghana saaya. Use dekhte hi yahi khayal aata hai.\n\nPhir dil dobara ek tamanna karta hai aur hum use samjhate hain. Chaahna aur khud ko rokna, dono saath chalte hain."
+  },
+  {
+   "id": "aaoge-jab-tum",
+   "title": "Aaoge Jab Tum",
+   "artist": "Original: Ustad Rashid Khan · Jab We Met",
+   "src": "media/aaoge-jab-tum.mp4",
+   "video": "media/aaoge-jab-tum.mp4",
+   "cover": "covers/aaoge-jab-tum.jpg",
+   "meaning": "Intezaar ka gaana, par udaas nahi. Yakeen hai ki wo aayega, aur uske aate hi aangan mein phool khilenge aur baarish bhi apni lagegi.\n\nJab tak wo nahi aata, raat, chaand aur saansein sab usi ki raah dekhte hain."
+  },
+  {
+   "id": "aaoge-jab-tum-2",
+   "title": "Aaoge Jab Tum (part 2)",
+   "artist": "Original: Ustad Rashid Khan · Jab We Met",
+   "src": "media/aaoge-jab-tum-2.mp4",
+   "video": "media/aaoge-jab-tum-2.mp4",
+   "cover": "covers/aaoge-jab-tum-2.jpg",
+   "meaning": "Usi intezaar ka doosra hissa. Is baar sur zyada bolte hain aur shabd kam, kyunki kuch intezaar shabdon mein aata hi nahi."
+  },
+  {
+   "id": "tere-mere-milan",
+   "title": "Tere Mere Milan Ki Ye Raina",
+   "artist": "Original: Lata Mangeshkar, Kishore Kumar · Abhimaan",
+   "src": "media/tere-mere-milan.mp4",
+   "video": "media/tere-mere-milan.mp4",
+   "cover": "covers/tere-mere-milan.jpg",
+   "meaning": "Do logon ke ek hone ki raat. Us raat se kuch naya khilega, isliye aankhon mein ek pyaari si bechaini hai.\n\nYe saath milke ek ghar aur ek kal ka sapna dekhne ka gaana hai."
+  },
+  {
+   "id": "isharon-isharon",
+   "title": "Isharon Isharon Mein",
+   "artist": "Original: Mohammed Rafi, Asha Bhosle · Kashmir Ki Kali",
+   "src": "media/isharon-isharon.mp4",
+   "video": "media/isharon-isharon.mp4",
+   "cover": "covers/isharon-isharon.jpg",
+   "meaning": "Pyaar bhari chhed-chhaad. Wo poochta hai: bina kuch bole, sirf isharon se dil chura lene ka ye hunar kahan se seekha?\n\nTareef bhi hai aur shikayat bhi, dono muskura ke."
+  },
+  {
+   "id": "tere-paas-main",
+   "title": "Tere Paas Main",
+   "artist": "Original: Main Vaapas Aaunga · A. R. Rahman",
+   "src": "media/tere-paas-main.mp4",
+   "video": "media/tere-paas-main.mp4",
+   "cover": "covers/tere-paas-main.jpg",
+   "meaning": "Doori jhooth hai. Main tere itne paas hoon jaise nadi ke paas uska kinara.\n\nSabse pyaari baat: main kaajal nahi jo mit jaaye, main to til hoon, jo hamesha rahega."
+  },
+  {
+   "id": "hum-tere-pyar-mein",
+   "title": "Hum Tere Pyar Mein Sara Alam",
+   "artist": "Original: Lata Mangeshkar · Dil Ek Mandir",
+   "src": "media/hum-tere-pyar-mein.mp4",
+   "video": "media/hum-tere-pyar-mein.mp4",
+   "cover": "covers/hum-tere-pyar-mein.jpg",
+   "meaning": "Tumhare pyaar mein maine poori duniya kho di, aur tum kehte ho ki bhool jao. Ye kaise ho sakta hai?\n\nPyaar ko pinjra kaha hai, aisa pinjra jo khud achha lagne laga. Jab usse pyaar ho gaya, tab azaadi ki baat dard deti hai."
+  },
+  {
+   "id": "mora-saiyaan",
+   "title": "Mora Saiyaan",
+   "artist": "Original: Shafqat Amanat Ali, Fuzön",
+   "src": "media/mora-saiyaan.mp4",
+   "video": "media/mora-saiyaan.mp4",
+   "cover": "covers/mora-saiyaan.jpg",
+   "meaning": "Main tumhe kitna chahta hoon, ye tum tab samjhoge jab main nahi rahunga. Saiyaan rooth ke chup hai, aur laakh koshish pe bhi nahi bolta.\n\nPyaar mein sabse bhaari cheez jhagda nahi, chuppi hoti hai."
+  },
+  {
+   "id": "aji-rooth-kar",
+   "title": "Aji Rooth Kar Ab Kahan Jaiyega",
+   "artist": "Original: Lata Mangeshkar · Arzoo",
+   "src": "media/aji-rooth-kar.mp4",
+   "video": "media/aji-rooth-kar.mp4",
+   "cover": "covers/aji-rooth-kar.jpg",
+   "meaning": "Rooth ke jaoge kahan? Jahan bhi jaoge, wahan humein hi paoge.\n\nManaane ka sabse pyaara tareeka: na minnat, na gussa, bas itna yakeen ki hum har jagah saath hain."
+  },
+  {
+   "id": "jaan-na-kaho",
+   "title": "Mujhe Jaan Na Kaho Meri Jaan",
+   "artist": "Original: Geeta Dutt · Anubhav",
+   "src": "media/jaan-na-kaho.mp4",
+   "video": "media/jaan-na-kaho.mp4",
+   "cover": "covers/jaan-na-kaho.jpg",
+   "meaning": "Mujhe jaan mat bulao, kyunki jaan to ek din shareer chhod ke chali jaati hai. Aur main kabhi jaana nahi chahti.\n\nMana karte-karte bhi 'meri jaan' keh dena hi is gaane ki shararat hai."
+  },
+  {
+   "id": "tere-bin",
+   "title": "Tere Bin",
+   "artist": "Original: Uzair Jaswal",
+   "src": "media/tere-bin.mp4",
+   "video": "media/tere-bin.mp4",
+   "cover": "covers/tere-bin.jpg",
+   "meaning": "Chaand poori chaandni bikher raha hai, par tum paas nahi ho to raat phir bhi sooni hai.\n\nSeedhi si baat, bina ghumaye: tumhare bina dil nahi lagta, ab aa jao."
+  },
+  {
+   "id": "kahan-ho-tum",
+   "title": "Kahan Ho Tum Chale Aao",
+   "artist": "Original: Nayyara Noor · Behzad Lakhnavi",
+   "src": "media/kahan-ho-tum.mp4",
+   "video": "media/kahan-ho-tum.mp4",
+   "cover": "covers/kahan-ho-tum.jpg",
+   "meaning": "Duniya ke gham se ghabra ke dil ne sirf ek naam pukara hai. Aana koi ehsaan nahi, mohabbat ka haq hai.\n\nDar bas ek hai: tumhari berukhi hi ek din jaan le legi."
+  },
+  {
+   "id": "o-meri-laila",
+   "title": "O Meri Laila",
+   "artist": "Original: Atif Aslam, Jyotica Tangri · Laila Majnu",
+   "src": "media/o-meri-laila.mp4",
+   "video": "media/o-meri-laila.mp4",
+   "cover": "covers/o-meri-laila.jpg",
+   "meaning": "Hawa mein udte patte jaisa main din-raat tumhari raahon mein bhatakta hoon. Mere achhe aur bure, dono mein tum shamil ho.\n\nTum bachpan ki jeb mein mile us purane sikke jaisi ho, jise sabse chhupa ke rakhne ka mann karta hai."
+  },
+  {
+   "id": "sun-saawariya",
+   "title": "Sun Saawariya",
+   "artist": "Original: Accha Insaan, AtharvaMusic, Yaani Karnawat",
+   "src": "media/sun-saawariya.mp4",
+   "video": "media/sun-saawariya.mp4",
+   "cover": "covers/sun-saawariya.jpg",
+   "meaning": "Sitare bhi tumhara pata pooch rahe hain. Mere aasmaan ki saari chamak tumhare kadmon ki dhool ke aage kam hai.\n\nTumhari reet samajh nahi aati, phir bhi main tumhari preet ke charkhe ke saath ghoomta rehta hoon."
+  },
+  {
+   "id": "bairan",
+   "title": "Bairan",
+   "artist": "Original: Banjaare",
+   "src": "media/bairan.mp4",
+   "video": "media/bairan.mp4",
+   "cover": "covers/bairan.jpg",
+   "meaning": "Uski payal ke jode ab tak sambhal ke rakhe hain. Jahan bhi jao, uski yaad pehle se wahan khadi milti hai.\n\nHaryanvi mein judaai ka gaana: khayal itne aate hain ki jeene nahi dete."
+  },
+  {
+   "id": "bairan-2",
+   "title": "Bairan (lamba version)",
+   "artist": "Original: Banjaare",
+   "src": "media/bairan-2.mp4",
+   "video": "media/bairan-2.mp4",
+   "cover": "covers/bairan-2.jpg",
+   "meaning": "Wahi gaana, thoda aur thehar ke. Yaad mein raatein kaise katti hain aur saamaan kaise insaan ki jagah le leta hai, ye isme aur gehra lagta hai."
+  },
+  {
+   "id": "kitida-navyane",
+   "title": "Kitida Navyane",
+   "artist": "Original: Mandar Apte, Aarya Ambekar · Ti Saddhya Kay Karte",
+   "src": "media/kitida-navyane.mp4",
+   "video": "media/kitida-navyane.mp4",
+   "cover": "covers/kitida-navyane.jpg",
+   "meaning": "Marathi mein: tumhare mann ko kitni baar awaaz doon, aur apne dil ko kitna rokoon?\n\nHar baar lagta hai bhool gaye, aur har baar yaad ek naye tareeke se laut aati hai."
+  },
+  {
+   "id": "bawra-mann-dekhne",
+   "title": "Bawra Mann Dekhne Chala Ek Sapna",
+   "artist": "Original: Swanand Kirkire · Hazaaron Khwaishein Aisi",
+   "src": "media/bawra-mann-dekhne.mp4",
+   "video": "media/bawra-mann-dekhne.mp4",
+   "cover": "covers/bawra-mann-dekhne.jpg",
+   "meaning": "Mann thoda paagal hai, aur ek utna hi paagal sapna dekhne nikla hai. Is samajhdaar duniya mein use bas ek haath chahiye jo utna hi bawra ho.\n\nSapne dekhte rehne ka, aur kisi ke saath dekhne ka gaana."
+  },
+  {
+   "id": "bawara-mann",
+   "title": "Bawara Mann",
+   "artist": "Original: Jubin Nautiyal, Neeti Mohan · Jolly LLB 2",
+   "src": "media/bawara-mann.mp4",
+   "video": "media/bawara-mann.mp4",
+   "cover": "covers/bawara-mann.jpg",
+   "meaning": "Mann kisi ki raah dekhte-dekhte taras gaya hai, aur aankhein baarish ban gayi hain.\n\nKam shabdon mein bas itna: tumhara intezaar hai."
+  },
+  {
+   "id": "mohabbat-karne-wale",
+   "title": "Mohabbat Karne Wale Kam Na Honge",
+   "artist": "Original: Mehdi Hassan · Hafeez Hoshiarpuri",
+   "src": "media/mohabbat-karne-wale.mp4",
+   "video": "media/mohabbat-karne-wale.mp4",
+   "cover": "covers/mohabbat-karne-wale.jpg",
+   "meaning": "Tumhe chahne wale kam nahi honge, tumhari mehfil sajti rahegi, bas hum nahi honge.\n\nIsme shikayat nahi hai. Itna gehra pyaar hai ki apni kami ko bhi shaanti se maan leta hai."
+  },
+  {
+   "id": "gulon-mein-rang",
+   "title": "Gulon Mein Rang Bhare",
+   "artist": "Original: Mehdi Hassan · Faiz Ahmed Faiz",
+   "src": "media/gulon-mein-rang.mp4",
+   "video": "media/gulon-mein-rang.mp4",
+   "cover": "covers/gulon-mein-rang.jpg",
+   "meaning": "Phoolon mein rang bhar gaya, bahaar ki hawa chal padi. Ab bas tum aa jao, taaki is baag ka kaarobaar chale.\n\nMausam taiyaar hai, sab kuch sundar hai, par tumhare bina adhoora hai."
+  },
+  {
+   "id": "woh-na-hoga",
+   "title": "Woh Na Hoga To Kya Kami Hogi",
+   "artist": "Original: Chandan Dass · Inayat",
+   "src": "media/woh-na-hoga.mp4",
+   "video": "media/woh-na-hoga.mp4",
+   "cover": "covers/woh-na-hoga.jpg",
+   "meaning": "Wo nahi hoga to kya kami hogi? Bas zindagi thodi adhoori rahegi. Baat halki lagti hai, par sab kuch isi mein hai.\n\nGham ko sona-chaandi kaha hai, kyunki gham na ho to khushi ki keemat bhi pata na chale."
+  },
+  {
+   "id": "khaas-geet",
+   "title": "Ek Khaas Geet",
+   "artist": "Dil se gaaya hua",
+   "src": "media/khaas-geet.mp4",
+   "video": "media/khaas-geet.mp4",
+   "cover": "covers/khaas-geet.jpg",
+   "meaning": ""
+  },
+  {
+   "id": "shri-ram-stuti",
+   "title": "Shri Ramchandra Kripalu Bhajman",
+   "artist": "Tulsidas",
+   "src": "media/shri-ram-stuti.mp4",
+   "video": "media/shri-ram-stuti.mp4",
+   "cover": "covers/shri-ram-stuti.jpg",
+   "meaning": "Mann se kaha gaya hai: us Ram ko yaad karo jo kripa se bhare hain aur jeevan ke dar ko door karte hain. Unki aankhein, haath aur charan naye kamal jaise bataye gaye hain.\n\nDin ki shuruaat ya raat ko mann shaant karne ke liye."
+  },
+  {
+   "id": "shri-ram-stuti-2",
+   "title": "Shri Ram Stuti (Manu Jaahi Raachehu)",
+   "artist": "Tulsidas",
+   "src": "media/shri-ram-stuti-2.mp4",
+   "video": "media/shri-ram-stuti-2.mp4",
+   "cover": "covers/shri-ram-stuti-2.jpg",
+   "meaning": "Stuti ka wo hissa jahan Gauri Sita ko aashirwad deti hain: jis saanvle, sahaj-sundar var mein tumhara mann rama hai, wahi tumhe milega.\n\nIsliye ise mann-chaha saathi milne ke aashirwad ki tarah gaaya jaata hai."
+  },
+  {
+   "id": "suprabhatam",
+   "title": "Suprabhatam",
+   "artist": "Shri Venkateshwara Suprabhatam",
+   "src": "media/suprabhatam.mp4",
+   "video": "media/suprabhatam.mp4",
+   "cover": "covers/suprabhatam.jpg",
+   "meaning": "Subah bhagwan ko pyaar se jagane ki stuti. Pehle Ram ko pukara jaata hai ki poorab mein subah ho rahi hai, uthiye.\n\nPhir prarthana hai ki aapke jaagne se teeno lokon ka mangal ho."
+  }
+ ]
+}
